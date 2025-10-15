@@ -1,0 +1,348 @@
+.
+├── api
+│   ├── index.php
+│   ├── orders.php
+│   ├── tickets.php
+│   └── usuarios.php
+├── arbol.txt
+├── auth
+│   └── JwtHandler.php
+├── composer.json
+├── composer.lock
+├── config
+│   └── Database.php
+├── controllers
+│   ├── OrderController.php
+│   ├── OrderDetailController.php
+│   └── UserController.php
+├── EJEMPLOS
+│   ├── api.zip
+│   ├── ordenes_files
+│   │   ├── bootstrap.bundle.min.js
+│   │   ├── bootstrap.min.css
+│   │   ├── css2.css
+│   │   ├── icon.css
+│   │   ├── logo-2.png
+│   │   └── main.css
+│   ├── ordenes.html
+│   ├── orden_recreadores_files
+│   │   ├── 017m.jpg
+│   │   ├── 018f.jpg
+│   │   ├── 018m.jpg
+│   │   ├── 019f.jpg
+│   │   ├── 019m.jpg
+│   │   ├── 020f.jpg
+│   │   ├── 020m.jpg
+│   │   ├── 021f.jpg
+│   │   ├── 021m.jpg
+│   │   ├── 022f.jpg
+│   │   ├── 022m.jpg
+│   │   ├── 023f.jpg
+│   │   ├── 023m.jpg
+│   │   ├── 024f.jpg
+│   │   ├── 024m.jpg
+│   │   ├── 025f.jpg
+│   │   ├── 025m.jpg
+│   │   ├── 026f.jpg
+│   │   ├── 026m.jpg
+│   │   ├── 027f.jpg
+│   │   ├── 027m.jpg
+│   │   ├── 028f.jpg
+│   │   ├── 028m.jpg
+│   │   ├── 029f.jpg
+│   │   ├── 029m.jpg
+│   │   ├── 030f.jpg
+│   │   ├── 030m.jpg
+│   │   ├── 031f.jpg
+│   │   ├── 031m.jpg
+│   │   ├── 032f.jpg
+│   │   ├── 032m.jpg
+│   │   ├── 033f.jpg
+│   │   ├── 033m.jpg
+│   │   ├── 034f.jpg
+│   │   ├── 034m.jpg
+│   │   ├── 035f.jpg
+│   │   ├── 035m.jpg
+│   │   ├── 036f.jpg
+│   │   ├── 036m.jpg
+│   │   ├── 037f.jpg
+│   │   ├── 037m.jpg
+│   │   ├── 038f.jpg
+│   │   ├── 038m.jpg
+│   │   ├── 039f.jpg
+│   │   ├── 039m.jpg
+│   │   ├── 040f.jpg
+│   │   ├── 040m.jpg
+│   │   ├── 041f.jpg
+│   │   ├── 041m.jpg
+│   │   ├── bootstrap.bundle.min.js
+│   │   ├── bootstrap.min.css
+│   │   ├── css2.css
+│   │   ├── icon.css
+│   │   ├── logo-2.png
+│   │   └── main.css
+│   ├── orden_recreadores.html
+│   ├── orden_salvavidas_files
+│   │   ├── 001m.jpg
+│   │   ├── 002f.jpg
+│   │   ├── 004m.jpg
+│   │   ├── 028m.jpg
+│   │   ├── 034f.jpg
+│   │   ├── 040f.jpg
+│   │   ├── 054m.jpg
+│   │   ├── 055f.jpg
+│   │   ├── 066f.jpg
+│   │   ├── atm.jpg
+│   │   ├── bootstrap.bundle.min.js
+│   │   ├── bootstrap.min.css
+│   │   ├── css2.css
+│   │   ├── default.png
+│   │   ├── icon.css
+│   │   ├── logo-2.png
+│   │   └── main.css
+│   ├── orden_salvavidas.html
+│   └── orden.zip
+├── index.php
+├── login.php
+├── vendor
+│   ├── autoload.php
+│   ├── composer
+│   │   ├── autoload_classmap.php
+│   │   ├── autoload_namespaces.php
+│   │   ├── autoload_psr4.php
+│   │   ├── autoload_real.php
+│   │   ├── autoload_static.php
+│   │   ├── ClassLoader.php
+│   │   ├── installed.json
+│   │   ├── installed.php
+│   │   ├── InstalledVersions.php
+│   │   ├── LICENSE
+│   │   └── platform_check.php
+│   └── firebase
+│       └── php-jwt
+│           ├── CHANGELOG.md
+│           ├── composer.json
+│           ├── LICENSE
+│           ├── README.md
+│           └── src
+│               ├── BeforeValidException.php
+│               ├── CachedKeySet.php
+│               ├── ExpiredException.php
+│               ├── JWK.php
+│               ├── JWTExceptionWithPayloadInterface.php
+│               ├── JWT.php
+│               ├── Key.php
+│               └── SignatureInvalidException.php
+└── views
+    ├── 2025-07-24-order.php
+    ├── contenido.php
+    ├── css
+    │   └── main.css
+    ├── formulario_orden.php
+    ├── funciones.php
+    ├── img
+    │   ├── avatars
+    │   │   ├── 000f.jpg
+    │   │   ├── 000m.jpg
+    │   │   ├── 001f.jpg
+    │   │   ├── 001m.jpg
+    │   │   ├── 002f.jpg
+    │   │   ├── 002m.jpg
+    │   │   ├── 003f.jpg
+    │   │   ├── 003m.jpg
+    │   │   ├── 004f.jpg
+    │   │   ├── 004m.jpg
+    │   │   ├── 005f.jpg
+    │   │   ├── 005m.jpg
+    │   │   ├── 006f.jpg
+    │   │   ├── 006m.jpg
+    │   │   ├── 007f.jpg
+    │   │   ├── 007m.jpg
+    │   │   ├── 008f.jpg
+    │   │   ├── 008m.jpg
+    │   │   ├── 009f.jpg
+    │   │   ├── 009m.jpg
+    │   │   ├── 010f.jpg
+    │   │   ├── 010m.jpg
+    │   │   ├── 011f.jpg
+    │   │   ├── 011m.jpg
+    │   │   ├── 012f.jpg
+    │   │   ├── 012m.jpg
+    │   │   ├── 013f.jpg
+    │   │   ├── 013m.jpg
+    │   │   ├── 014f.jpg
+    │   │   ├── 014m.jpg
+    │   │   ├── 015f.jpg
+    │   │   ├── 015m.jpg
+    │   │   ├── 016f.jpg
+    │   │   ├── 016m.jpg
+    │   │   ├── 017f.jpg
+    │   │   ├── 017m.jpg
+    │   │   ├── 018f.jpg
+    │   │   ├── 018m.jpg
+    │   │   ├── 019f.jpg
+    │   │   ├── 019m.jpg
+    │   │   ├── 020f.jpg
+    │   │   ├── 020m.jpg
+    │   │   ├── 021f.jpg
+    │   │   ├── 021m.jpg
+    │   │   ├── 022f.jpg
+    │   │   ├── 022m.jpg
+    │   │   ├── 023f.jpg
+    │   │   ├── 023m.jpg
+    │   │   ├── 024f.jpg
+    │   │   ├── 024m.jpg
+    │   │   ├── 025f.jpg
+    │   │   ├── 025m.jpg
+    │   │   ├── 026f.jpg
+    │   │   ├── 026m.jpg
+    │   │   ├── 027f.jpg
+    │   │   ├── 027m.jpg
+    │   │   ├── 028f.jpg
+    │   │   ├── 028m.jpg
+    │   │   ├── 029f.jpg
+    │   │   ├── 029m.jpg
+    │   │   ├── 030f.jpg
+    │   │   ├── 030m.jpg
+    │   │   ├── 031f.jpg
+    │   │   ├── 031m.jpg
+    │   │   ├── 032f.jpg
+    │   │   ├── 032m.jpg
+    │   │   ├── 033f.jpg
+    │   │   ├── 033m.jpg
+    │   │   ├── 034f.jpg
+    │   │   ├── 034m.jpg
+    │   │   ├── 035f.jpg
+    │   │   ├── 035m.jpg
+    │   │   ├── 036f.jpg
+    │   │   ├── 036m.jpg
+    │   │   ├── 037f.jpg
+    │   │   ├── 037m.jpg
+    │   │   ├── 038f.jpg
+    │   │   ├── 038m.jpg
+    │   │   ├── 039f.jpg
+    │   │   ├── 039m.jpg
+    │   │   ├── 040f.jpg
+    │   │   ├── 040m.jpg
+    │   │   ├── 041f.jpg
+    │   │   ├── 041m.jpg
+    │   │   ├── 042f.jpg
+    │   │   ├── 042m.jpg
+    │   │   ├── 043f.jpg
+    │   │   ├── 043m.jpg
+    │   │   ├── 044f.jpg
+    │   │   ├── 044m.jpg
+    │   │   ├── 045f.jpg
+    │   │   ├── 045m.jpg
+    │   │   ├── 046f.jpg
+    │   │   ├── 046m.jpg
+    │   │   ├── 047f.jpg
+    │   │   ├── 047m.jpg
+    │   │   ├── 048f.jpg
+    │   │   ├── 048m.jpg
+    │   │   ├── 049f.jpg
+    │   │   ├── 049m.jpg
+    │   │   ├── 050f.jpg
+    │   │   ├── 050m.jpg
+    │   │   ├── 051f.jpg
+    │   │   ├── 051m.jpg
+    │   │   ├── 052f.jpg
+    │   │   ├── 052m.jpg
+    │   │   ├── 053f.jpg
+    │   │   ├── 053m.jpg
+    │   │   ├── 054f.jpg
+    │   │   ├── 054m.jpg
+    │   │   ├── 055f.jpg
+    │   │   ├── 055m.jpg
+    │   │   ├── 056f.jpg
+    │   │   ├── 056m.jpg
+    │   │   ├── 057f.jpg
+    │   │   ├── 057m.jpg
+    │   │   ├── 058f.jpg
+    │   │   ├── 058m.jpg
+    │   │   ├── 059f.jpg
+    │   │   ├── 059m.jpg
+    │   │   ├── 060f.jpg
+    │   │   ├── 060m.jpg
+    │   │   ├── 061f.jpg
+    │   │   ├── 061m.jpg
+    │   │   ├── 062f.jpg
+    │   │   ├── 062m.jpg
+    │   │   ├── 063f.jpg
+    │   │   ├── 063m.jpg
+    │   │   ├── 064f.jpg
+    │   │   ├── 064m.jpg
+    │   │   ├── 065f.jpg
+    │   │   ├── 065m.jpg
+    │   │   ├── 066f.jpg
+    │   │   ├── 066m.jpg
+    │   │   ├── 067f.jpg
+    │   │   ├── 067m.jpg
+    │   │   ├── 068f.jpg
+    │   │   ├── 068m.jpg
+    │   │   ├── 069f.jpg
+    │   │   ├── 069m.jpg
+    │   │   ├── 070f.jpg
+    │   │   ├── 070m.jpg
+    │   │   ├── 071f.jpg
+    │   │   ├── 071m.jpg
+    │   │   ├── 072f.jpg
+    │   │   ├── 072m.jpg
+    │   │   ├── 073m.jpg
+    │   │   ├── 074m.jpg
+    │   │   ├── atm.jpg
+    │   │   ├── da.jpg
+    │   │   ├── il.jpg
+    │   │   ├── jr.jpg
+    │   │   └── ld.jpg
+    │   ├── favicon
+    │   │   ├── android-icon-144x144.png
+    │   │   ├── android-icon-192x192.png
+    │   │   ├── android-icon-36x36.png
+    │   │   ├── android-icon-48x48.png
+    │   │   ├── android-icon-72x72.png
+    │   │   ├── android-icon-96x96.png
+    │   │   ├── apple-icon-114x114.png
+    │   │   ├── apple-icon-120x120.png
+    │   │   ├── apple-icon-144x144.png
+    │   │   ├── apple-icon-152x152.png
+    │   │   ├── apple-icon-180x180.png
+    │   │   ├── apple-icon-57x57.png
+    │   │   ├── apple-icon-60x60.png
+    │   │   ├── apple-icon-72x72.png
+    │   │   ├── apple-icon-76x76.png
+    │   │   ├── apple-icon.png
+    │   │   ├── apple-icon-precomposed.png
+    │   │   ├── browserconfig.xml
+    │   │   ├── favicon-16x16.png
+    │   │   ├── favicon-32x32.png
+    │   │   ├── favicon-96x96.png
+    │   │   ├── favicon.ico
+    │   │   ├── manifest.json
+    │   │   ├── ms-icon-144x144.png
+    │   │   ├── ms-icon-150x150.png
+    │   │   ├── ms-icon-310x310.png
+    │   │   └── ms-icon-70x70.png
+    │   ├── logo-2.png
+    │   ├── Organizador-de-turnos-de-trabajo-1725269106000.webp
+    │   ├── recreacionistas.png
+    │   ├── undraw_building_blocks_re_5ahy.svg
+    │   ├── undraw_checking_boxes_re_9h8m.svg
+    │   ├── undraw_online_stats_0g94.svg
+    │   ├── undraw_researching_re_fuod.svg
+    │   ├── undraw_selected_box_09k4.svg
+    │   ├── undraw_super_thank_you_re_f8bo.svg
+    │   ├── undraw_time_management_re_tk5w.svg
+    │   ├── undraw_tutorial_video_re_wepc.svg
+    │   ├── undraw_undraw_undraw_search_engines_041x_-2-_cl95_fiwb.svg
+    │   └── undraw_warning_re_eoyh.svg
+    ├── js
+    ├── login.php
+    ├── order_add.php
+    ├── order_add.php~
+    ├── order.php
+    ├── order.php~
+    ├── orders.php
+    └── orders.php~
+
+20 directories, 326 files

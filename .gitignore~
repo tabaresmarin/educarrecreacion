@@ -1,0 +1,7 @@
+# Ejemplo de un archivo .gitignore para un proyecto web
+EJEMPLOS/
+node_modules/
+vendor/
+.env
+uploads/
+*.log
